@@ -1,5 +1,7 @@
 # CrashLens
 
+[![Windows build and tests](https://github.com/Patrick-R3yes/Crash-Lens/actions/workflows/windows.yml/badge.svg)](https://github.com/Patrick-R3yes/Crash-Lens/actions/workflows/windows.yml)
+
 A modern viewer for Windows blue screen (bug check) crash dumps, written in Rust.
 It does the job BlueScreenView does: read the small dumps Windows saves in
 `C:\Windows\Minidump` and show what crashed. It adds plain-language
@@ -116,3 +118,7 @@ The Windows build is a single `.exe` with no extra DLLs. It uses egui/eframe wit
 - No full stack unwinding or Microsoft symbol server lookups; the stack view is a scan for driver addresses, like BlueScreenView's.
 - Kernel and complete dumps (`MEMORY.DMP`) show the summary only.
 - Application (user-mode) crash dumps (`MDMP`) aren't supported; they're reported as such.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

@@ -5,6 +5,7 @@ edition = "2024"
 rust-version = "1.95"
 description = "Modern viewer for Windows blue screen crash dumps"
 repository = "https://github.com/Patrick-R3yes/Crash-Lens"
+license = "MIT"
 default-run = "crashlens"
 
 [dependencies]
